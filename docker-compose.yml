@@ -1,0 +1,7 @@
+version: "3.9"
+services:
+  flappy:
+    build: .
+    image: reyhandhani11/flappy-bird-game:dev
+    ports:
+      - "8081:80"
